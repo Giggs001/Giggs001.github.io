@@ -33,4 +33,5 @@ Then open `index.html` in a browser at 360px and 1280px wide. Nothing may scroll
 - The repo is edited on Windows and served from Linux. GitHub Pages paths are case-sensitive, so `Styles.css` and `styles.css` are different files there. Keep all filenames lowercase.
 - `.gitattributes` forces LF line endings. Do not commit CRLF.
 - Do not publish the phone number, even though it is on the CV.
+- The deploy publishes only the files copied into `_site` (see the copy step in `.github/workflows/deploy.yml`). Any new file the page needs, such as an image or a second stylesheet, must also be added to that copy step, or it will be missing from the live site.
 - Pushing changes under `.github/workflows/` needs a credential with the `workflow` scope. If a push is rejected for that reason, report it in the ticket rather than working around it.

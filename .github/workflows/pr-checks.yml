@@ -1,0 +1,30 @@
+name: PR checks
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  html-validate:
+    name: Validate HTML
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Run html-validate
+        run: npx --yes html-validate index.html
+
+  link-check:
+    name: Check links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Run lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # LinkedIn answers automated requests with its own status 999, so accept it.
+          args: --no-progress --accept 200,999 index.html
+          fail: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
