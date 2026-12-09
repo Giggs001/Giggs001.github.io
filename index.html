@@ -17,6 +17,17 @@
       <p>I studied Systems Engineering at the University of Lagos (B.Sc., CGPA 4.45/5.00, Sept 2026) and now work there as a Research Software Developer on the Linguistics Corpus Project. I build Python/FastAPI backends, hardware-in-the-loop simulation harnesses, grounded ASR/LLM pipelines, offline NLP desktop tools, and C++/WebAssembly web applications.</p>
     </section>
     <section>
+      <h2>Selected work</h2>
+      <h3>Skyrim Multimodal Route Planner (Oct 2026 to Nov 2026)</h3>
+      <p>I built a terrain-aware route planner for foot, horseback and carriage travel across a 2000x2000 heightmap and biome grid with about 400 named locations. The core pathfinding router is written in C++ and compiled to WebAssembly, runs in a browser Web Worker, and is regression-tested against a 310-route ground-truth baseline. The front end uses Preact, Vite and Leaflet and is deployed on Cloudflare Workers, and you can try it at <a href="https://skyrim-route-planner.giggs.workers.dev" rel="noopener">https://skyrim-route-planner.giggs.workers.dev</a>.</p>
+      <h3>Backend Developer Intern, Brandcery Group (May 2025 to Oct 2025)</h3>
+      <p>I built Python/FastAPI microservices for Wakarri (transport booking) and Ouul (multi-tenant enterprise social, events and B2B marketplace) using PostgreSQL, SQLAlchemy 2.0 and Alembic. I wrote a multi-tenant role-based access control system (JWT, bcrypt, tenant-aware OAuth2) and integrated Paystack payments, Prembly KYC, Eventbrite OAuth2 and Redis rate limiting. I also cut authenticated API response times by about 70% by replacing an N+1 RBAC permission-check loop with a single SQLAlchemy joinedload query.</p>
+      <h3>native_corpus, University of Lagos (Sept 2026 to present)</h3>
+      <p>I am building an offline Python, FastAPI, SQLite, and WebView2 desktop concordance tool and text-cleaning pipeline for low-resource Igbo manuscripts, together with a linguistics faculty researcher. It reconstructs tone marks from PDFs at character level (pypdfium2/PDFium) and enforces Unicode NFC normalization. It keeps an append-only SHA-256 provenance ledger (runs.jsonl), uses Git pre-commit and CI checks to keep restricted manuscripts out of the repository, and comes with Windows (PyInstaller + Inno Setup) and macOS installers.</p>
+      <h3>Smart BSF Breeding System, undergraduate thesis (2026)</h3>
+      <p>For my thesis I ran unmodified ESP32-S3 firmware in Wokwi, extended with 7 custom C/WebAssembly peripheral chips and coupled to a 6-domain thermal-moisture model and biological growth ODEs. I then validated the same firmware on physical ESP32-S3 silicon over a 126-vector branch-coverage sweep and a full 42-day lifecycle: 109,560 request-response exchanges, 3.32 ms p50 latency, zero unrecovered failures. The hardware runs surfaced real-silicon defects missed in emulation, including watchdog resets with absent sensors and silent USB-JTAG TX frame drops.</p>
+    </section>
+    <section>
       <h2>Contact</h2>
       <ul>
         <li>Email: <a href="mailto:giggs1803@gmail.com">giggs1803@gmail.com</a></li>
