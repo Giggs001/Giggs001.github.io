@@ -16,6 +16,7 @@ A one-page personal site for Gideon Ebuka Okolie, served by GitHub Pages at http
 - Use the system font stack and black or near-black text on white. One link colour.
 - Write in plain first person. No marketing words ("passionate", "cutting-edge", "leveraging", "results-driven" and so on).
 - Copy numbers exactly as they appear in `docs/FACTS.md`. Do not round, combine or add metrics. If a fact you need is missing, stop and ask in the ticket instead of inventing it.
+- Facts must match `docs/FACTS.md` exactly (names, dates, numbers, titles, links), but the sentences around them should read naturally. Do not paste a FACTS.md line into the page as a whole sentence ("My education is a B.Sc. ...", "Current role: ..."). Write ordinary first-person sentences and put the exact facts inside them. Short labelled lists, such as the Contact links, are fine as lists.
 - External links get `rel="noopener"`. The email address is a `mailto:` link.
 - Semantic HTML: one `h1`, sections with `h2`, real lists. Every image (if any) has alt text.
 
