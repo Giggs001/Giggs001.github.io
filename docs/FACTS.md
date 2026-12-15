@@ -6,7 +6,7 @@ The only source of facts for the site. Copied from Gideon's CV; keep numbers exa
 
 - Name: Gideon Ebuka Okolie
 - Location: Lagos, Nigeria (WAT, UTC+1)
-- Education: B.Sc. Systems Engineering, University of Lagos, CGPA 4.45/5.00, Sept 2026
+- Education: B.Sc. Systems Engineering, University of Lagos, First Class (CGPA 4.52/5.00), Sept 2026
 - Current role: Research Software Developer, University of Lagos (Linguistics Corpus Project), Sept 2026 to present
 - Summary: Systems Engineering graduate who builds Python/FastAPI backends, hardware-in-the-loop simulation harnesses, grounded ASR/LLM pipelines, offline NLP desktop tools, and C++/WebAssembly web applications.
 - Languages: English and Igbo (native), French (intermediate)
